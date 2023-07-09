@@ -1,0 +1,1 @@
+1. [Urgent: Server side template injection via Smarty template allows for RCE](https://hackerone.com/reports/164224)
